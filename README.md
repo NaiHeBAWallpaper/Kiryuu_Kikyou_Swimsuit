@@ -1,3 +1,5 @@
+![Kiryuu Kikyou (Swimsuit) wallpaper preview](assets/loading.jpg)
+
 # Kiryuu Kikyou (Swimsuit)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
